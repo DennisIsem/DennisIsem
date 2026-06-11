@@ -20,7 +20,7 @@ Construyo suites de automatización E2E/API con Cypress, integradas en pipelines
 
 ---
 
-📫 **Contacto:**  · dxonai@miumg.edu.gt
+📫 **Contacto:**  · denisxona5@gmail.com
 
 <!--
 **DennisIsem/DennisIsem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
