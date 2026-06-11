@@ -17,6 +17,7 @@ Construyo suites de automatización E2E/API con Cypress, integradas en pipelines
 | [cypress-e2e-suite](https://github.com/DennisIsem/cypress-e2e-suite) | Automatización E2E + API testing con Cypress | Cypress, JavaScript |
 | [jenkins-devsecops-pipeline](https://github.com/DennisIsem/jenkins-devsecops-pipeline) | Pipeline CI/CD con SCA, Trivy, OWASP ZAP y Security Gate | Jenkins, Docker, Trivy |
 | [qa-management-workflow](https://github.com/DennisIsem/qa-management-workflow) | Gestión QA: plan de testing, trazabilidad y Kanban board | GitHub Projects |
+| [docker-infra](https://github.com/DennisIsem/docker-infra) | Infraestructura como código con Docker Compose | Docker, Nginx, PostgreSQL |
 
 ---
 
